@@ -10,12 +10,29 @@ body {
 	padding: 0.5rem 0.8rem;
 	margin-bottom: 1rem;
 	cursor: pointer;
-	transition: all 0.5s ease-out;
+}
+
+.list-item.correct {
+	border: 1px solid rgb(21, 90, 21);
+	background: rgba(7, 250, 7, 0.208);
+}
+
+.list-item.correct:hover {
+	background: rgba(7, 250, 7, 0.208);
 }
 
 .list-item:hover {
 	background: rgb(204, 204, 204);
 	transition: all 0.3s ease-out;
+}
+
+.list-item.incorrect {
+	border: 1px solid rgb(92, 13, 15);
+	background: rgba(255, 2, 2, 0.208);
+}
+
+.list-item.incorrect:hover {
+	background: rgba(255, 2, 2, 0.208);
 }
 
 @media screen and (min-width: 426px) {
